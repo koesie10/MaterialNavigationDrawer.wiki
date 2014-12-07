@@ -1,4 +1,3 @@
-# MaterialNavigationDrawer wiki
 this is a simple wiki that show you all library functionality
 
 ### Sections
