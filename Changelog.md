@@ -1,0 +1,12 @@
+#### 1.1.3
+- Added both Fragment support ( Google support Fragment and Android Fragment)
+
+#### 1.1
+- Added notification functionality
+- passing to android.app.Fragment from support Fragment
+
+#### 1.0.1
+- Added to maven central repository
+
+#### 1.0
+- Create base Navigation Drawer with material design style and Sections
