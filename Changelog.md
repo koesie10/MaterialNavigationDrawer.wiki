@@ -4,6 +4,7 @@
 #### 1.1
 - Added notification functionality
 - passing to android.app.Fragment from support Fragment
+- Added secondAccount and thirdAccount functionality
 
 #### 1.0.1
 - Added to maven central repository
