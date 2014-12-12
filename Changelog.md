@@ -1,3 +1,6 @@
+#### 1.1.7
+- Added Multiple Account support with max of 3. 
+
 #### 1.1.3
 - Added both Fragment support ( Google support Fragment and Android Fragment)
 
