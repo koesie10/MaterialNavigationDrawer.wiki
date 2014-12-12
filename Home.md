@@ -79,6 +79,35 @@ A separator (or divisor) is a simple grey line used for diversify group of secti
         this.addDivisor();
     }
 ```
+### Account
+A collection of user data.<br>
+This library not implements an Android Account, it allows only to set user data in your navigation drawer.<br>
+**NB** At this time you can add accounts until a max number of 3 accounts.
+
+###### Create Accounts methods
+```java
+public MaterialAccount(String title, String subTitle, Drawable photo,Bitmap background)
+
+public MaterialAccount(String title, String subTitle, Drawable photo,Drawable background)
+
+public MaterialAccount(String title, String subTitle, Bitmap photo, Drawable background)
+
+public MaterialAccount(String title, String subTitle, Bitmap photo, Bitmap background)
+```
+
+###### Add to your navigation drawer
+```java
+MaterialAccount account;
+this.addAccount(account);
+```
+
+###### Know when your account is clicked / when it change
+implements <code>MaterialAccountListener</code> in your <code>MaterialNavigationDrawer</code>
+and then connect your listener to the navigation drawer
+```java
+// set listener
+this.setAccountListener(this);
+```
 
 ### FAQ
 
