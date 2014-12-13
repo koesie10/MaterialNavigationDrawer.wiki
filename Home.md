@@ -138,3 +138,20 @@ From your Fragment:
 ```java
 ((MaterialNavigationDrawer)this.getActivity()).getCurrentSection();
 ```
+##### How can I set user background/user photo asynchronously?
+When your image is loaded from the web, in your async Thread change your account information like this:
+```java
+// set photo
+account.setPhoto(photo);
+// set background
+account.setBackground(background);
+```
+And then call the <code>notifyAccountDataChanged</code> method on ui thread:
+```java
+runOnUiThread(new Runnable() {
+        @Override
+        public void run() {
+            notifyAccountDataChanged();
+        }
+    });
+```
