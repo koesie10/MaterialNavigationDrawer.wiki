@@ -1,3 +1,9 @@
+#### 1.1.9
+- navigation drawer under status bar and status bar colors
+
+#### 1.1.8
+- Async load for account informations
+
 #### 1.1.7
 - Added Multiple Account support with max of 3. 
 
