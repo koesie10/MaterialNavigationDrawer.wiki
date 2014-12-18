@@ -106,14 +106,14 @@ From your Activity:
 // get toolbar
 this.getToolbar();
 // get Action Bar
-this.getActionBar();
+this.getSupportActionBar();
 ```
 From your Fragment:
 ```java
 // get toolbar
 ((MaterialNavigationDrawer)this.getActivity()).getToolbar();
 // get action bar
-this.getActivity().getActionBar();
+this.getActivity().getSupportActionBar();
 ```
 
 ##### How can I get the current Section?
