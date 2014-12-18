@@ -1,3 +1,9 @@
+### 1.2
+- fixed addSection bug finded [here](https://github.com/neokree/MaterialNavigationDrawer/issues/21)
+- now there are Dark (default) and Light version of <code>MaterialNavigationDrawerTheme</code>
+- removed useless <code>newBottomSection()</code>, use <code>newSection()</code> instead
+- added <code>getAccountAtCurrentPosition(int position)</code> that get the current account at position passed.
+
 #### 1.1.9
 - navigation drawer under status bar and status bar colors
 
