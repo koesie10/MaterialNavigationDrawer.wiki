@@ -35,27 +35,15 @@ _It is a list used exclusively for About, Settings or other things like this._
     // icon drawable and text section, it opens a fragment
     public MaterialSection newSection(String title, Drawable icon, Fragment target)
 ```
-
-###### Create Bottom Section methods
+###### Add Section Methods
 ```java
-    // only text section, it opens an activity
-    public MaterialSection newBottomSection(String title,Intent target)
-    
-    // only text section, it opens a fragment
-    public MaterialSection newBottomSection(String title,Fragment target)
-    
-    // icon bitmap and text section, it opens an activity
-    public MaterialSection newBottomSection(String title, Bitmap icon,Intent target)
-    
-    // icon bitmap and text section, it opens a fragment
-    public MaterialSection newBottomSection(String title, Bitmap icon,Fragment target)
-    
-    // icon drawable and text section, it opens an activity
-    public MaterialSection newBottomSection(String title, Drawable icon, Intent target)
-    
-    // icon drawable and text section, it opens a fragment
-    public MaterialSection newBottomSection(String title, Drawable icon, Fragment target)
+// add section to the top list
+public void addSection(MaterialSection section)
+
+// add section to the bottom list
+public void addBottomSection(MaterialSection section)
 ```
+
 ###### Change Section Color
 ```java
 int color = Color.parseColor("FFFFFF");
@@ -154,4 +142,26 @@ runOnUiThread(new Runnable() {
             notifyAccountDataChanged();
         }
     });
+```
+##### How can I get the current Account?
+
+From your Activity:
+```java
+this.getCurrentAccount();
+```
+From your Fragment:
+```java
+((MaterialNavigationDrawer)this.getActivity()).getCurrentAccount();
+```
+
+##### How can I get an account knowing his current position?
+
+From your Activity:
+```java
+int position;
+this.getAccountAtCurrentPosition(position);
+```
+From your Fragment:
+```java
+((MaterialNavigationDrawer)this.getActivity()).getAccountAtCurrentPosition(position);
 ```
