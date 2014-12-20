@@ -1,3 +1,16 @@
+### 1.2.5
+- fixed tablet width drawer bug
+- added fade effect when switching between accounts for background image
+
+### 1.2.4
+- added Google Gmail app transitions when switching accounts.
+
+### 1.2.1
+- fixed return null on init() [issue](https://github.com/neokree/MaterialNavigationDrawer/issues/24)
+- added DarkActionBar theme
+- fixed fragments overlapping [issue](https://github.com/neokree/MaterialNavigationDrawer/issues/23)
+- now is possible change actionbar title from fragment
+
 ### 1.2
 - fixed addSection bug found [here](https://github.com/neokree/MaterialNavigationDrawer/issues/21)
 - now there are Dark (default) and Light version of <code>MaterialNavigationDrawerTheme</code>
