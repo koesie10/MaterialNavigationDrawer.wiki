@@ -1,3 +1,9 @@
+### 1.2.6
+- added multi pane support
+- removed arrow animation when drawer is open/close
+- bottomSections now is not pinned to the bottom following material design guidelines
+- fixed account image background height problem
+
 ### 1.2.5
 - fixed tablet width drawer bug
 - added fade effect when switching between accounts for background image
