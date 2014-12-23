@@ -165,3 +165,18 @@ From your Fragment:
 ```java
 ((MaterialNavigationDrawer)this.getActivity()).getAccountAtCurrentPosition(position);
 ```
+
+##### Can I add multi pane support to my navigation drawer? 
+Yes, of course. <br>
+multi pane support makes the drawer always open on the left, but only with tablet in landscape mode.<br>
+for activate it, add this method to your <code>init()</code>
+```java
+addMultiPaneSupport();
+```
+
+##### How enable the toolbar arrow effect?
+for default, it is disabled.
+If you want to re-enable it add this to your <code>init()</code> method:
+```java
+allowArrowAnimation();
+```
