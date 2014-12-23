@@ -45,9 +45,11 @@ public void addBottomSection(MaterialSection section)
 ```
 
 ###### Change Section Color
+When a section that has a color is opened, the toolbar background color is setted to this value, and the status bar color is setted with the value of colorDark. <br>
+If a section with color is clicked the text color (into the drawer) is colored with his color. If the section has an icon, the icon have the color of the section.
+
 ```java
-int color = Color.parseColor("FFFFFF");
-mySection.setSectionColor(color);
+mySection.setSectionColor(color,colorDark);
 ```
 ###### Set/get number notifications
 ```java
