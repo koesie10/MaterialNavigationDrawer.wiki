@@ -22,18 +22,27 @@ _It is a list used exclusively for About, Settings or other things like this._
     
     // only text section, it opens a fragment
     public MaterialSection newSection(String title,Fragment target)
+
+    // only text section, it calls target.onClick() method when section is clicked
+    public MaterialSection newSection(String title,MaterialSectionListener target)
     
     // icon bitmap and text section, it opens an activity
     public MaterialSection newSection(String title, Bitmap icon,Intent target)
     
     // icon bitmap and text section, it opens a fragment
     public MaterialSection newSection(String title, Bitmap icon,Fragment target)
+
+    // icon bitmap and text section, it calls target.onClick() method when section is clicked
+    public MaterialSection newSection(String title, Bitmap icon,MaterialSectionListener target)
     
     // icon drawable and text section, it opens an activity
     public MaterialSection newSection(String title, Drawable icon, Intent target)
     
     // icon drawable and text section, it opens a fragment
     public MaterialSection newSection(String title, Drawable icon, Fragment target)
+
+    // icon drawable and text section, it calls target.onClick() method when section is clicked
+    public MaterialSection newSection(String title, Drawable icon, MaterialSectionListener target)
 ```
 ###### Add Section Methods
 ```java
@@ -57,6 +66,14 @@ int number = 4;
 mySection.setNotifications(number);
 
 int notifications = mySection.getNotifications();
+```
+### Subheaders
+###### Add subheader method
+```java
+@Override
+    public void init(Bundle savedInstanceState) {
+        this.addSubheader("Subheader title");
+    }
 ```
 
 ### Separators
@@ -182,3 +199,20 @@ If you want to re-enable it add this to your <code>init()</code> method:
 ```java
 allowArrowAnimation();
 ```
+
+##### How can I takes the toolbar color when a section with color is clicked? 
+Well, if you want to follow exactly the material design guidelines you have not to do it. 
+If you want to mock this functionality, on your extended Fragment class insert this code:
+```java
+@Override
+    public void onResume() {
+        super.onResume();
+        ((MaterialNavigationDrawer)this.getActivity()).changeToolbarColor(primaryColor,primaryColorDark);
+    }
+```
+##### My app do not require an account, how I can disable account information? 
+You can simple use this method instead adding Accounts:
+```java
+this.replaceDrawerHeader(header);
+```
+where header is the bitmap or drawable used for the header of your drawer.
