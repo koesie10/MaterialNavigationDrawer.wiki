@@ -1,3 +1,9 @@
+### 1.2.7
+- added Roboto font instead default internal font.
+- added subheaders support.
+- added method for remove account data section from drawer.
+- section now support custom listeners.
+
 ### 1.2.6
 - added multi pane support
 - removed arrow animation when drawer is open/close
