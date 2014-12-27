@@ -1,5 +1,14 @@
+### 1.2.8
+- added support for int resources in <code>newSection</code> methods
+- changed method name from <code>addSuheader</code> to <code>addSubheader</code>
+- added support to API 10 (Gingerbread)
+- added ripple effect on every device with API 14+, thanks to [Android-UI library](https://github.com/markushi/android-ui)
+- added learning pattern, now as default drawer will be open on starts.
+- added back pattern.
+
+
 ### 1.2.7
-- added Roboto font instead default internal font.
+- added Roboto font instead default internal font, thanks to [Calligraphy library](https://github.com/chrisjenx/Calligraphy)
 - added subheaders support.
 - added method for remove account data section from drawer.
 - section now support custom listeners.
