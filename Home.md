@@ -34,6 +34,15 @@ _It is a list used exclusively for About, Settings or other things like this._
 
     // icon bitmap and text section, it calls target.onClick() method when section is clicked
     public MaterialSection newSection(String title, Bitmap icon,MaterialSectionListener target)
+
+    // icon int resource and text section, it opens an activity
+    public MaterialSection newSection(String title, int icon,Intent target)
+    
+    // icon int resource and text section, it opens a fragment
+    public MaterialSection newSection(String title, int icon,Fragment target)
+
+    // icon int resource and text section, it calls target.onClick() method when section is clicked
+    public MaterialSection newSection(String title, int icon,MaterialSectionListener target)
     
     // icon drawable and text section, it opens an activity
     public MaterialSection newSection(String title, Drawable icon, Intent target)
@@ -116,6 +125,25 @@ and then connect your listener to the navigation drawer
 // set listener
 this.setAccountListener(this);
 ```
+### Learning Pattern
+When the Activity starts, the drawer will be open automatically for let the users to know that there is a navigation drawer. It seems like pretty obvious to us, but there are some users that must be taught to do that (unfortunatelly).
+
+if you want to disable it, add this code to your <code>init()</code> method:
+```java
+this.disableLearningPattern();
+```
+### Back Pattern
+There are a lot of methods for use the back button. 
+Actually this library supports these patterns:
+- Back Anywhere (default) <br>_(if user click on back button, the activity will close)_
+- Back to first <br>_(if user click on back button, the content change to the first section fragment)_
+
+for setting the pattern add in your init this code:
+```java
+setBackPattern(MaterialNavigationDrawer.BACKPATTERN_BACK_TO_FIRST);
+```
+
+if you have some pattern to suggest please comment on this [issue](https://github.com/neokree/MaterialNavigationDrawer/issues/33), thanks.
 
 ### FAQ
 
