@@ -52,6 +52,7 @@ public void addSection(MaterialSection section)
 // add section to the bottom list
 public void addBottomSection(MaterialSection section)
 ```
+**NOTE** that the first section you added is opened when the activity starts, so it **must** have a Fragment as target.
 
 ###### Change Section Color
 When a section that has a color is opened, the toolbar background color is setted to this value, and the status bar color is setted with the value of colorDark. <br>
