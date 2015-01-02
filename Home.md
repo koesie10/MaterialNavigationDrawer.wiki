@@ -14,6 +14,8 @@ There are two different lists where you can add your section:
 - Bottom List<br>
 _It is a list used exclusively for About, Settings or other things like this._
 
+**NOTE** If you add to the bottom list a section that doesn't mean that your section is pinned to the bottom.<br>
+See [Material design guidelines](http://www.google.com/design/spec/patterns/navigation-drawer.html) > **Settings and support** for a complete explanation
 ###### Create Section methods
 
 ```java
