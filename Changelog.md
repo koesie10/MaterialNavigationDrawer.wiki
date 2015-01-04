@@ -1,3 +1,13 @@
+### 1.2.9
+- Added backpattern custom
+- resolved multipanes problems
+- removed default ripple support to all devices, added possibility to set to all 14+ devices.
+- added text notifications on sections
+- fixed change to first section on device rotation
+- added DrawerListener callbacks
+- fixed multiple clicks on drawer closing
+- added drawer header types
+
 ### 1.2.8
 - added support for int resources in <code>newSection</code> methods
 - changed method name from <code>addSuheader</code> to <code>addSubheader</code>
