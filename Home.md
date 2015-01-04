@@ -1,6 +1,44 @@
 # MaterialNavigationDrawer wiki
 this is a simple wiki that show you all library functionality
 
+### Drawer Type
+It determines the type of the drawer.<br>
+At this time, this library implements these types:
+- Accounts
+- Image
+- No Header
+- Custom
+
+###### Accounts
+Like the mosts google like apps, it shows the account information.<br>
+This is the default drawer type, visit the [Account section](https://github.com/neokree/MaterialNavigationDrawer/wiki#account) for other information.
+###### Image
+It shows a simple image in 16:9 <br>
+To enable it, add this line to your custom Theme in your <code>styles.xml</code>:
+```xml
+<item name="drawerType">@integer/DRAWERTYPE_IMAGE</item>
+```
+Then you can set your image in your Activity using this code in your <code>init()</code> method:
+```java
+this.setDrawerHeaderImage(this.getResources().getDrawable(YOUR_DRAWABLE));
+```
+###### No Header
+Simple removes the header from the drawer.<br>
+To enable it, add this line to your custom Theme in your <code>styles.xml</code>:
+```xml
+<item name="drawerType">@integer/DRAWERTYPE_NO_HEADER</item>
+```
+###### Custom Header
+replace the 16:9 header space in your drawer with a custom view.<br>
+To enable it, add this line to your custom Theme in your <code>styles.xml</code>:
+```xml
+<item name="drawerType">@integer/DRAWERTYPE_CUSTOM</item>
+```
+Then you can set your view in your Activity using this code in your <code>init()</code> method:
+```java
+View view = LayoutInflater.from(this).inflate(R.layout.custom_drawer,null);
+setDrawerHeaderCustom(view);
+```
 ### Sections
 A section is a simple element of your navigation drawer list. 
 There are two type of section at this time: 
@@ -139,13 +177,36 @@ There are a lot of methods for use the back button.
 Actually this library supports these patterns:
 - Back Anywhere (default) <br>_(if user click on back button, the activity will close)_
 - Back to first <br>_(if user click on back button, the content change to the first section fragment)_
+- Custom backpattern <br>_(see below)_
 
 for setting the pattern add in your init this code:
 ```java
 setBackPattern(MaterialNavigationDrawer.BACKPATTERN_BACK_TO_FIRST);
 ```
+###### BACKPATTERN_CUSTOM:
+When you use this backpattern you should override this method in your <code>MaterialNavigationDrawer</code> Activity:
+```java
+@Override
+    protected MaterialSection backToSection(MaterialSection currentSection) {
+        // example of use:
+        if(currentSection == night) {
+            return last;
+        }
 
+        if(currentSection == last) {
+            return section1;
+        }
+        return super.backToSection(currentSection);
+    }
+```
 if you have some pattern to suggest please comment on this [issue](https://github.com/neokree/MaterialNavigationDrawer/issues/33), thanks.
+
+### Multipane
+multi pane support makes the drawer always open on the left, but only with tablet in landscape mode.<br>
+for activate it, add this method to your <code>init()</code>
+```java
+addMultiPaneSupport();
+```
 
 ### FAQ
 
@@ -216,14 +277,6 @@ From your Fragment:
 ((MaterialNavigationDrawer)this.getActivity()).getAccountAtCurrentPosition(position);
 ```
 
-##### Can I add multi pane support to my navigation drawer? 
-Yes, of course. <br>
-multi pane support makes the drawer always open on the left, but only with tablet in landscape mode.<br>
-for activate it, add this method to your <code>init()</code>
-```java
-addMultiPaneSupport();
-```
-
 ##### How enable the toolbar arrow effect?
 for default, it is disabled.
 If you want to re-enable it add this to your <code>init()</code> method:
@@ -241,9 +294,17 @@ If you want to mock this functionality, on your extended Fragment class insert t
         ((MaterialNavigationDrawer)this.getActivity()).changeToolbarColor(primaryColor,primaryColorDark);
     }
 ```
-##### My app do not require an account, how I can disable account information? 
-You can simple use this method instead adding Accounts:
-```java
-this.replaceDrawerHeader(header);
+
+##### How enable the ripple support on lower devices? 
+Ripple support activate the ripple when a section is clicked/tapped. 
+As default is enabled on Lollipop devices and on Kitkat devices if Theme use a <code>TranslucentKitKatStatusBar</code> Theme
+To enable it on all 14+ devices, add this line to your custom theme:
+```xml
+<item name="rippleBackport">true</item>
 ```
-where header is the bitmap or drawable used for the header of your drawer.
+
+##### I want to set other value than numbers as notification
+You could set a Text as your notification using:
+```java
+section.setNotificationsText("MyValue");
+```
