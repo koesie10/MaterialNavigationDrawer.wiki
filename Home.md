@@ -157,6 +157,13 @@ public MaterialAccount(String title, String subTitle, Bitmap photo, Bitmap backg
 MaterialAccount account;
 this.addAccount(account);
 ```
+###### Update the accounts informations asyncronously
+```java
+// change the account information
+account1.setTitle("example");
+// update the drawer views information
+notifyAccountDataChanged();
+```
 
 ###### Know when your account is clicked / when it change
 implements <code>MaterialAccountListener</code> in your <code>MaterialNavigationDrawer</code>
