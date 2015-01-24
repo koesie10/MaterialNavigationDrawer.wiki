@@ -25,7 +25,7 @@ public class MyNavigationDrawer extends MaterialNavigationDrawer {
 
 ### init method
 This method is called into the ActionBarActivity onCreate method.<br>
-It is used for inserts the drawer list items (called Sections) and Accounts, if you are using the account drawer type. <br>
+It is used for inserts the drawer list items (called [Sections](Sections)) and Accounts, if you are using the account drawer type. <br>
 If you are doing a migration from another navigation drawer, you should put all activity customization here.<br>
 
 **N.B. You must have at least one section added to the drawer or it is useless.**
