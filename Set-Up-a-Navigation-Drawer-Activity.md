@@ -1,7 +1,7 @@
 Setting up an Activity is a three step process:
 
-1. [Create the activity class](Step-1-Create-the-activity-class)
-2. [Create the theme](Step-2-Create-the-theme) 
+1. [Create the activity class](# Step 1: Create the activity class)
+2. [Create the theme](# Step 2: Create the theme) 
 3. [Connect all to the manifest](Step-3-Connect-all-to-the-manifest) 
 
 # Step 1: Create the activity class
