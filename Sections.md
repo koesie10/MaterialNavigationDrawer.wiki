@@ -30,41 +30,41 @@ MaterialSection section = newSection("Section 1", new FragmentIndex());
 This is the simplest section you could use. <br>
 For others, there is a complete list:
 ```java
-    // only text section, it opens an activity
-    public MaterialSection newSection(String title,Intent target)
-    
-    // only text section, it opens a fragment
-    public MaterialSection newSection(String title,Fragment target)
+// only text section, it opens an activity
+public MaterialSection newSection(String title,Intent target)
 
-    // only text section, it calls target.onClick() method when section is clicked
-    public MaterialSection newSection(String title,MaterialSectionListener target)
-    
-    // icon bitmap and text section, it opens an activity
-    public MaterialSection newSection(String title, Bitmap icon,Intent target)
-    
-    // icon bitmap and text section, it opens a fragment
-    public MaterialSection newSection(String title, Bitmap icon,Fragment target)
+// only text section, it opens a fragment
+public MaterialSection newSection(String title,Fragment target)
 
-    // icon bitmap and text section, it calls target.onClick() method when section is clicked
-    public MaterialSection newSection(String title, Bitmap icon,MaterialSectionListener target)
+// only text section, it calls target.onClick() method when section is clicked
+public MaterialSection newSection(String title,MaterialSectionListener target)
 
-    // icon int resource and text section, it opens an activity
-    public MaterialSection newSection(String title, int icon,Intent target)
-    
-    // icon int resource and text section, it opens a fragment
-    public MaterialSection newSection(String title, int icon,Fragment target)
+// icon bitmap and text section, it opens an activity
+public MaterialSection newSection(String title, Bitmap icon,Intent target)
 
-    // icon int resource and text section, it calls target.onClick() method when section is clicked
-    public MaterialSection newSection(String title, int icon,MaterialSectionListener target)
-    
-    // icon drawable and text section, it opens an activity
-    public MaterialSection newSection(String title, Drawable icon, Intent target)
-    
-    // icon drawable and text section, it opens a fragment
-    public MaterialSection newSection(String title, Drawable icon, Fragment target)
+// icon bitmap and text section, it opens a fragment
+public MaterialSection newSection(String title, Bitmap icon,Fragment target)
 
-    // icon drawable and text section, it calls target.onClick() method when section is clicked
-    public MaterialSection newSection(String title, Drawable icon, MaterialSectionListener target)
+// icon bitmap and text section, it calls target.onClick() method when section is clicked
+public MaterialSection newSection(String title, Bitmap icon,MaterialSectionListener target)
+
+// icon int resource and text section, it opens an activity
+public MaterialSection newSection(String title, int icon,Intent target)
+
+// icon int resource and text section, it opens a fragment
+public MaterialSection newSection(String title, int icon,Fragment target)
+
+// icon int resource and text section, it calls target.onClick() method when section is clicked
+public MaterialSection newSection(String title, int icon,MaterialSectionListener target)
+
+// icon drawable and text section, it opens an activity
+public MaterialSection newSection(String title, Drawable icon, Intent target)
+
+// icon drawable and text section, it opens a fragment
+public MaterialSection newSection(String title, Drawable icon, Fragment target)
+
+// icon drawable and text section, it calls target.onClick() method when section is clicked
+public MaterialSection newSection(String title, Drawable icon, MaterialSectionListener target)
 ```
 
 Then you have to add your section to the drawer list
@@ -94,19 +94,19 @@ mySection.setNotifications(number);
 
 int notifications = mySection.getNotifications();
 ```
-## Targets
+# Targets
 The target is what the section open when it is clicked. 
 There are three types of target:
 - Fragment
 - Intent
 - Custom
 
-#### Fragment
+### Fragment
 Is the default target.<br>
 When the section is clicked, the target fragment is replaced with the current one.
 
-#### Intent
+### Intent
 When the section is clicked, the library calls the <code>startActivity()</code> with your intent. 
 
-#### Custom
+### Custom
 When the section is clicked, the library calls your <code>MaterialSectionListener</code> onClick.
