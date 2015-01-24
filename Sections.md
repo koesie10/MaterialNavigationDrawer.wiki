@@ -95,7 +95,7 @@ mySection.setNotifications(number);
 int notifications = mySection.getNotifications();
 ```
 # Targets
-The target is what the section open when it is clicked. 
+The target is what the drawer open when the section is clicked. 
 There are three types of target:
 - Fragment
 - Intent
