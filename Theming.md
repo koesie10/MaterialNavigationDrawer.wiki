@@ -9,7 +9,7 @@ As default, the drawer type is setted to Accounts.
 <img src="https://raw.github.com/neokree/MaterialNavigationDrawer/master/art/screen4.jpg" width="300" /><br> 
 This type of drawer is based on google apps, and implements the same animations.
 
-<!-- Check the [Accounts page](Accounts) for all explanation -->
+Check the [Accounts page](Accounts) for all explanation
 
 ### Image
 <img src="https://raw.github.com/neokree/MaterialNavigationDrawer/master/art/screen7.jpg" width="300" /><br>
