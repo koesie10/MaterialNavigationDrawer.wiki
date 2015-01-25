@@ -47,7 +47,7 @@ Like the official android themes, there are three types of the same theme:
 - MaterialNavigationDrawer.Light
 - MaterialNavigationDrawer.Light.DarkActionBar
 
-<!-- For advanced theme customization, please go there: [Advanced Theme Customization]() -->
+For advanced theme customization, please go there: [Advanced Theme Customization](Theming)
 
 # Step 3: Connect all to the manifest
 The final step, you have to declare into your manifest the activity:
