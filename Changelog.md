@@ -1,4 +1,4 @@
-### 1.3 alpha
+### 1.3
 - added multiple profile support
 - added account section list
 - fixed bug at #33 issue
