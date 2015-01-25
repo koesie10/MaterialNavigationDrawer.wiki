@@ -1,3 +1,13 @@
+### 1.3 alpha
+- added multiple profile support
+- added account section list
+- fixed bug at #33 issue
+- hiding menu when the drawer is open (testing)
+- added RTL support
+- added master/detail flow
+- added drawer dark theme on -> MaterialNavigationDrawerTheme
+- fixed OutOfMemory errors
+
 ### 1.2.9
 - Added backpattern custom
 - resolved multipanes problems
