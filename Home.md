@@ -1,5 +1,5 @@
 # MaterialNavigationDrawer wiki
-this is a simple wiki that show you all library functionality
+**This wiki refers to the old 1.2.9 version.<br> For the newest 1.3 please be patient, I'm working to create the documentation.<br> If you don't know how to do something, you could send me a mail**
 
 ### Drawer Type
 It determines the type of the drawer.<br>
