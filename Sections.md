@@ -11,7 +11,7 @@ There are two type of section at this time:
 Every section could have a notifications number.<br>
 Every section have a [target](#targets).
 
-There are two different lists where you can add your section: 
+There are three different lists where you can add your section: 
 - Top list (default list)
 - Bottom List<br>
 _It is a list used exclusively for About, Settings or other things like this._
