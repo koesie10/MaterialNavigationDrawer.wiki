@@ -99,3 +99,10 @@ If you want to create a navigation drawer with different color than the dark or 
         <item name="subheaderStyle">@style/MySubheaderTheme</item>
 </style>
 ```
+
+### Remove change account button from Accounts header
+<img src="https://raw.github.com/neokree/MaterialNavigationDrawer/master/art/accountChangeButton.jpg" width="300" /><br>
+You can remove it setting this item into your theme configuration:
+```xml
+<item name="singleAccount">true</item>
+```
