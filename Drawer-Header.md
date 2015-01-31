@@ -7,7 +7,7 @@ At this time, this library implements these types:
 - Custom
 
 # Accounts
-Like the mosts google like apps, it shows the account information.<br>
+Like the mosts google like apps, it shows the account informations.<br>
 This is the default drawer type, visit the [Account section](https://github.com/neokree/MaterialNavigationDrawer/wiki#account) for other information.
 
 # Image
