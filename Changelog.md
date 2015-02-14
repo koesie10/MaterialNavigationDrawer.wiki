@@ -8,7 +8,8 @@
 - fixed [#140](https://github.com/neokree/MaterialNavigationDrawer/issues/140) bug
 - now section can use his real color using <code>newSectionWithRealColor</code> methods
 - fixed section click behaviour [#91](https://github.com/neokree/MaterialNavigationDrawer/issues/91) 
-
+- fixed layout problems [#137](https://github.com/neokree/MaterialNavigationDrawer/issues/137)
+- sections are now clickable if drawer is not closed properly [#120](https://github.com/neokree/MaterialNavigationDrawer/issues/120)
 
 ### 1.3
 - added multiple profile support
