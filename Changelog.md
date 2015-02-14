@@ -1,3 +1,15 @@
+### 1.3.1
+- changed ripple effect library to [material-ripple](https://github.com/balysv/material-ripple)
+- account type -> created methods for set programmatically the username and email text color.
+- fixed more than 3 tabs bug [#149](https://github.com/neokree/MaterialNavigationDrawer/issues/149)
+- fixed smallestScreenWidthDp bug [#145](https://github.com/neokree/MaterialNavigationDrawer/issues/145)
+- fixed background clickable bug [#146](https://github.com/neokree/MaterialNavigationDrawer/issues/146)
+- fixed [#143](https://github.com/neokree/MaterialNavigationDrawer/issues/143) bug
+- fixed [#140](https://github.com/neokree/MaterialNavigationDrawer/issues/140) bug
+- now section can use his real color using <code>newSectionWithRealColor</code> methods
+- fixed section click behaviour [#91](https://github.com/neokree/MaterialNavigationDrawer/issues/91) 
+
+
 ### 1.3
 - added multiple profile support
 - added account section list
