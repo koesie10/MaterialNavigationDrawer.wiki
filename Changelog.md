@@ -1,3 +1,11 @@
+### 1.3.2
+- updated material-ripple library
+- resolved issue [#157](https://github.com/neokree/MaterialNavigationDrawer/issues/157)
+- resolved back to pattern issue with toolbar [#181](https://github.com/neokree/MaterialNavigationDrawer/issues/181)
+- resolved issue [#157](https://github.com/neokree/MaterialNavigationDrawer/issues/157)
+- added method <code>removeAccount</code>, now accounts can be removed programmatically.
+- added method <code>isDrawerOpen</code> for checking if drawer is open or close
+
 ### 1.3.1
 - changed ripple effect library to [material-ripple](https://github.com/balysv/material-ripple)
 - account type -> created methods for set programmatically the username and email text color.
