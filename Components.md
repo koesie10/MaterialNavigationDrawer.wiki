@@ -1,8 +1,14 @@
 This is a list of library components.
 
-## [Account](Accounts) 
+## Accounts 
+A collection of user data.
 
-## [Sections](Sections)
+[See more](Accounts)
+
+## Sections
+A section is a simple element of your navigation drawer list. 
+
+[See more](Sections)
 
 ## Subheaders
 A subheader is a divisor line with text that allows you to create groups inside the drawer
