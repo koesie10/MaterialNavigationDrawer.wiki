@@ -96,3 +96,13 @@ You could set a Text as your notification using:
 ```java
 section.setNotificationsText("MyValue");
 ```
+### How I can change the section from another section? 
+If your fragment is a section target, you can get the MaterialNavigationDrawer parsing it from the fragment.<br>
+example:
+```java
+ ((MaterialNavigationDrawer)this.getActivity()).setFragment( ... )
+ ((MaterialNavigationDrawer)this.getActivity()).setSection( ... )
+ ((MaterialNavigationDrawer)this.getActivity()).setSectionChild( ... )
+```
+
+
