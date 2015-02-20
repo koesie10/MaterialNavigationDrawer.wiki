@@ -1,10 +1,10 @@
 This is a list of library components.
 
-# [Account](Accounts) 
+## [Account](Accounts) 
 
-# [Sections](Sections)
+## [Sections](Sections)
 
-# Subheaders
+## Subheaders
 A subheader is a divisor line with text that allows you to create groups inside the drawer
 
 ###### Add subheader method
@@ -15,7 +15,7 @@ public void init(Bundle savedInstanceState) {
 }
 ```
 
-# Separators
+## Separators
 A separator (or divisor) is a simple grey line used for diversify group of sections.
 
 ###### Add separator method
