@@ -25,19 +25,21 @@ From your Fragment:
 ```java
 ((MaterialNavigationDrawer)this.getActivity()).getCurrentSection();
 ```
-### How can I set user background/user photo asynchronously?
-When your image is loaded from the web, in your async Thread change your account information like this:
+### How can I add/remove/change account asynchronously?
+First you should add/change your account:
 ```java
-// set photo
-account.setPhoto(photo);
-// set background
-account.setBackground(background);
+account = new MaterialAccount( ... );
+addAccount(account); // add a new account 
+account.setBackground( ... ); // change account informations
+
 ```
-And then call the <code>notifyAccountDataChanged</code> method on ui thread:
+And then call the <code>notifyAccountDataChanged</code> method on ui thread:<br>
+_(if you want to remove the account you should move the call into the main thread)_
 ```java
 runOnUiThread(new Runnable() {
         @Override
         public void run() {
+            // removeAccount(account);
             notifyAccountDataChanged();
         }
     });
