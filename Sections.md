@@ -110,3 +110,6 @@ When the section is clicked, the library calls the <code>startActivity()</code> 
 
 ### Custom
 When the section is clicked, the library calls your <code>MaterialSectionListener</code> onClick.
+
+**NOTE:** after the click, this type of section remains hightlinked.<br>
+You can override this behaviour calling the <code>section.unSelect()</code> in your listener.
