@@ -9,7 +9,7 @@ Create two java classes:
 - The navigation drawer class
 - The first section class
 
-Follow [this](Set up a Navigation Drawer) guide for setting up the navigation drawer.
+Follow [this](Set up a Navigation Drawer Activity) guide for setting up the navigation drawer.
 now move to the first section class and make it <code>extends Fragment</code>.
 It's the time to move your content!
 ```java
@@ -60,7 +60,7 @@ For doing that follow this simple rule: __The code I'm looking for needs to be g
 For example if you move your <code>optionsMenu</code> methods into the Navigation Drawer activity class, this means that the menu is visible for all section app, but if it is related to a single section you need to move that code to the Fragment class. (and see [this question](http://stackoverflow.com/questions/8308695/android-options-menu-in-fragment) if you don't know how to have optionsMenu in Fragments)
 
 # 3. Connect your fragment as first section
-Now that all code has been moved, it's time to connect your drawer content. Go to your Navigation Drawer activity and create a new section that have your Fragment as a target (check the [Setup](Set up a Navigation Drawer) if you don't remember how to do this)
+Now that all code has been moved, it's time to connect your drawer content. Go to your Navigation Drawer activity and create a new section that have your Fragment as a target (check the [Setup](Set up a Navigation Drawer Activity) if you don't remember how to do this)
 
 # 4. Declare the activity
 All activities should be declared in the Android Manifest, so open it and add the new Navigation Drawer activity.
