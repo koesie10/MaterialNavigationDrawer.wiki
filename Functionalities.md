@@ -1,7 +1,12 @@
 ### Learning Pattern
 When the Activity starts, the drawer will be open automatically for let the users to know that there is a navigation drawer. It seems like pretty obvious to us, but there are some users that must be taught to do that (unfortunatelly).
+__(alpha, ufficially released in 1.3.3)__
+**Statically**, add this line in your navigation drawer theme: 
+```xml
+<item name="learningPattern">false</item>
+```
 
-if you want to disable it, add this code to your <code>init()</code> method:
+**Programmatically**, add this code to your <code>init()</code> method:
 ```java
 this.disableLearningPattern();
 ```
@@ -36,7 +41,25 @@ if you have some pattern to suggest please comment on this [issue](https://githu
 
 ### Multipane
 multi pane support makes the drawer always open on the left, but only with tablet in landscape mode.<br>
-for activate it, add this method to your <code>init()</code>
+**Statically**, add this line in your navigation drawer theme:
+```xml
+<item name="multipaneSupport">true</item>
+```
+**Programmatically**, add this method to your <code>init()</code>
 ```java
 addMultiPaneSupport();
 ```
+### Default Section Loaded
+__(alpha, ufficially released in 1.3.3)__
+You can override the first section that is loaded when the navigation drawer starts.
+**Statically**, add this line in your navigation drawer theme:
+```xml
+<item name="defaultSectionLoaded">0</item>
+<!-- 0 is default for the first, 1 for second etc. -->
+```
+**Programmatically**, add this method to your <code>init()</code>
+```java
+setDefaultSectionLoaded(0);
+```
+
+**NOTE** the section number starts from 0.
