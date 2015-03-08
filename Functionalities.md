@@ -1,8 +1,9 @@
 ### Learning Pattern
-When the Activity starts, the drawer will be open automatically for let the users to know that there is a navigation drawer. It seems like pretty obvious to us, but there are some users that must be taught to do that (unfortunatelly).
-__(alpha, ufficially released in 1.3.3)__
+When the Activity starts, the drawer will be open automatically for let the users to know that there is a navigation drawer. It seems like pretty obvious to us, but there are some users that must be taught to do that (unfortunatelly).<br />
+
 **Statically**, add this line in your navigation drawer theme: 
 ```xml
+<!-- alpha, ufficially released from 1.3.3 -->
 <item name="learningPattern">false</item>
 ```
 
@@ -50,7 +51,7 @@ multi pane support makes the drawer always open on the left, but only with table
 addMultiPaneSupport();
 ```
 ### Default Section Loaded
-__(alpha, ufficially released in 1.3.3)__
+_(alpha, ufficially released in 1.3.3)_ <br>
 You can override the first section that is loaded when the navigation drawer starts.
 **Statically**, add this line in your navigation drawer theme:
 ```xml
