@@ -52,7 +52,7 @@ addMultiPaneSupport();
 ```
 ### Default Section Loaded
 _(alpha, ufficially released in 1.3.3)_ <br>
-You can override the first section that is loaded when the navigation drawer starts.
+You can override the first section that is loaded when the navigation drawer starts.<br>
 **Statically**, add this line in your navigation drawer theme:
 ```xml
 <item name="defaultSectionLoaded">0</item>
