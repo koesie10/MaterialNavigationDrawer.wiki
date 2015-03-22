@@ -1,3 +1,11 @@
+### 1.3.3 
+- added 'enable action bar shadow' functionality
+- resolved issue [#230](https://github.com/neokree/MaterialNavigationDrawer/issues/230)
+- added 'Default section loaded' functionality
+- fixed issue [#200](https://github.com/neokree/MaterialNavigationDrawer/issues/200)
+- fixed issue [#187](https://github.com/neokree/MaterialNavigationDrawer/issues/187)
+- added method <code>removeSection</code> for removing sections at runtime
+
 ### 1.3.2
 - updated material-ripple library
 - resolved issue [#157](https://github.com/neokree/MaterialNavigationDrawer/issues/157)
