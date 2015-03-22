@@ -51,7 +51,6 @@ multi pane support makes the drawer always open on the left, but only with table
 addMultiPaneSupport();
 ```
 ### Default Section Loaded
-_(alpha, ufficially released in 1.3.3)_ <br>
 You can override the first section that is loaded when the navigation drawer starts.<br>
 **Statically**, add this line in your navigation drawer theme:
 ```xml
@@ -64,3 +63,13 @@ setDefaultSectionLoaded(0);
 ```
 
 **NOTE** the section number starts from 0.
+
+### Enable Action Bar Shadow / Toolbar Elevation
+**Statically**, add this line in your navigation drawer theme:
+```xml 
+<item name="toolbarElevation">true</item>
+```
+**Programmatically**, add this method to your <code>init()</code>
+```java
+enableToolbarElevation();
+```
